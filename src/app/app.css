@@ -1,0 +1,27 @@
+.menu-btn {
+position: fixed;
+top: 10px;
+left: 10px;
+z-index: 1001; /* siempre encima */
+padding: 10px 15px;
+background-color: #007bff;
+color: white;
+border: none;
+cursor: pointer;
+border-radius: 4px;
+}
+
+.menu-btn:hover {
+background-color: #0056b3;
+}
+
+.content {
+
+padding: 20px;
+transition: margin-left 0.3s ease;
+}
+
+/* Si sidebar está oculto */
+:host ::ng-deep app-sidebar ~ .content {
+margin-left: 0;
+}

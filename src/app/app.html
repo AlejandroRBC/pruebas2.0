@@ -1,0 +1,18 @@
+
+<!-- este boton llama a la funcion para ocultar el Navbar -->
+<button  (click)="interruptorNavbar()" class="menu-btn">☰ Menú</button>
+<!--  y el componente muestra si la variaable esNavbarVisible  es true-->
+@if (esNavbarVisible) {
+    
+    <app-navbar></app-navbar>
+}
+
+<div class="content">
+    <app-historial-produto></app-historial-produto>
+    <app-inventario></app-inventario>
+    <app-detalle-venta></app-detalle-venta>
+    <app-historial-ventas></app-historial-ventas>
+    <app-historial-produto></app-historial-produto>
+    <app-inicio></app-inicio>
+    <router-outlet></router-outlet>
+</div>
