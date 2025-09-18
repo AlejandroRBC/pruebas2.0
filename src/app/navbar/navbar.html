@@ -1,0 +1,23 @@
+<nav class="navbar">
+    
+    
+    <a href="#" class="navbar-logo">
+        <span>Farmacia Oasis</span>
+    </a>
+    <div class="navbar-palanca" (click)="switchMenu()">
+        <span>☰</span>
+    </div>
+</nav>
+
+<div class="overlay-menu" [class.active]="esMenuAbierto" (click)="cerrarMenu()">
+    <div class="sidebar" (click)="$event.stopPropagation()">
+        <button class="cerrar-btn" (click)="cerrarMenu()">&times;</button> 
+        <div class="menu-items">
+            <a href="#"><i>Inicio</i></a>
+            <a href="#"><i>Inventario</i></a>
+            <a href="#"><i>Historial Ventas</i></a>
+            <a href="#"><i>Historial Producto</i></a>
+            <a href="#"><i>Generar Reportes</i></a>
+        </div>
+    </div>
+</div>

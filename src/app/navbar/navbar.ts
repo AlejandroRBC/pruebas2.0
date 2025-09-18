@@ -1,0 +1,18 @@
+import { Component } from '@angular/core';
+
+@Component({
+  selector: 'app-navbar',
+  imports: [],
+  templateUrl: './navbar.html',
+  styleUrl: './navbar.css'
+})
+export class Navbar {
+  esMenuAbierto = false;
+  switchMenu() {
+    this.esMenuAbierto = !this.esMenuAbierto;
+  }
+
+  cerrarMenu() {
+    this.esMenuAbierto = false;
+  }
+}
